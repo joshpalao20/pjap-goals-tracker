@@ -29,7 +29,7 @@ const styles = StyleSheet.create({
   link: {
     marginVertical: 20,
     padding: 16,
-    backgroundColor: '#1062c0ff',
+    backgroundColor: '#101297ff',
     color: 'white',
     borderRadius: 8,
   },
